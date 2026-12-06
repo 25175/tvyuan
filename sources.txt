@@ -1,254 +1,254 @@
-# 2026-12-06 06:59:49
+# 2026-12-06 16:18:30
 
-[45ms] https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-
-[50ms] 我的
-https://iptv-org.github.io/iptv/categories/news.m3u
-
-[60ms] 我的
-https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
-
-[62ms] vv
-https://qist.wyfc.qzz.io/jsm.json
-
-[68ms] 潇洒
-https://qist.wyfc.qzz.io/xiaosa/api.json
-
-[82ms] 香雅情
-https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
-
-[91ms] ok
-https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt
-
-[91ms] 111
-https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json
-
-[97ms] 宝盒VIP
-https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json
-
-[97ms] 王二小放牛娃
-https://www.xn--4kq62z5rby2qupq9ub.top/
-
-[100ms] 我的
-https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
-
-[112ms] 饭太硬
-https://qist.wyfc.qzz.io/fty.json
-
-[117ms] apple
-https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
-
-[121ms] 5
-https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json
-
-[137ms] 极速
-https://jszyapi.com/api.php/provide/vod/at/json
-
-[138ms] 我
-https://dxawi.github.io/0/0.json
-
-[154ms] 我的
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-
-[155ms] noimank
-https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
-
-[160ms] liu123
-http://xhztv.top/dc
-
-[161ms] https://clun.top/fun.json
-https://clun.top/fun.json
-
-[171ms] TvBox 单仓
-https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json
-
-[175ms] 高级的很
-https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json
-
-[175ms] Noimank · 多仓
-https://gh-proxy.com/https://raw.githubusercontent.com/noimank/tvbox/master/tvboxmuti.json
-
-[185ms] 荐片
-https://tv.203511.xyz/0821.json
-
-[195ms] 11
-https://ghfast.top/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
-
-[195ms] 45
-https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json
-
-[231ms] 帆帆帆帆
+[66ms] 帆帆帆帆
 https://cyuan.netlify.app/tvbox/lives/18+/18+2023.txt
 
-[235ms] https://9280.kstore.space/wex.json
-https://9280.kstore.space/wex.json
+[67ms] noimank
+https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json
 
-[251ms] 00000
-https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
+[72ms] 我的
+https://iptv-org.github.io/iptv/categories/news.m3u
 
-[284ms] 01
-https://pz.v88.qzz.io?format=2&source=full
+[75ms] 我
+https://dxawi.github.io/0/0.json
 
-[351ms] 拾光多仓
-http://xmbjm.fh4u.org/dc.txt
+[75ms] 宝盒VIP
+https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json
 
-[367ms] 饭太硬
-http://fty.888484.xyz/tv
+[76ms] 香雅情
+https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
 
-[382ms] 猎人IPTV
-https://github.com/xisohi/CHINA-IPTV
+[78ms] 111
+https://raw.githubusercontent.com/wwb521/live/refs/heads/main/video.json
 
-[390ms] 123
-http://47.96.82.41:5188/rose/18/xgg.json
+[79ms] 我的
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
 
-[392ms] 1
-http://xtvantsc.xyz/4gtv.json
+[87ms] apple
+https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json
 
-[412ms] 1
-https://9280.kstore.vip/aiwex.json
+[88ms] 潇洒
+https://qist.wyfc.qzz.io/xiaosa/api.json
 
-[419ms] my interface
-http://124.223.214.31:8/api.json
+[96ms] vv
+https://qist.wyfc.qzz.io/jsm.json
 
-[437ms] 我的
-https://teach.link/7BgCf8
+[102ms] https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
 
-[478ms] 謳歌
-http://tv.nxog.top/
+[103ms] 45
+https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json
 
-[480ms] 欧拉
-http://tv.nxog.top
+[129ms] https://clun.top/fun.json
+https://clun.top/fun.json
 
-[487ms] 月光宝盒
-https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
+[131ms] 荐片
+https://tv.203511.xyz/0821.json
 
-[493ms] 牛二
-https://9280.kstore.space/newwex.json
-
-[500ms] 王二小
-https://9280.kstore.vip/newwex.json
-
-[501ms] 牛儿
-https://9280.kstore.space/wex.json
-
-[519ms] 多个多仓
+[147ms] 多个多仓
 http://raw.liucn.cc/box/dc.txt
 
-[529ms] PG
-https://www.252035.xyz/p/jsm.json
+[152ms] Noimank · 多仓
+https://gh-proxy.com/https://raw.githubusercontent.com/noimank/tvbox/master/tvboxmuti.json
 
-[534ms] 11
-http://a.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8Capp&mz=index&jar=index&123&b=tv
-
-[534ms] tv
-https://www.252035.xyz/z/FongMi.json
-
-[557ms] 1
-http://8.138.7.223/tv.txt
-
-[583ms] 软件
-http://47.96.82.41:5188/api.json
-
-[584ms] 大嗷呜
-https://9763.kstore.vip/aowu.json
-
-[599ms] 摸鱼儿
-https://6800.kstore.vip/fish.json
-
-[660ms] 饭太硬
-http://fty.333232.xyz/tv
-
-[686ms] 哦
-https://a.nxog.top?mm=328&ou=%E8%A3%85%F0%9F%85%B1
-
-[696ms] 王二小放牛娃
-http://tv.999888987.xyz
-
-[734ms] 少儿频道
-https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer
-
-[749ms] 直播
+[153ms] 直播
 https://mpimg.cn/text.php?hash=aeada10283cf466c508e6b05b5a11719
 
-[765ms] http://www.xn--sss604efuw.net/tv
-http://www.xn--sss604efuw.net/tv
+[154ms] 极速
+https://jszyapi.com/api.php/provide/vod/at/json
 
-[792ms] 王二小接口
-http://tvbox.xn--4kq62z5rby2qupq9ub.top/
+[171ms] 我的
+https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
 
-[821ms] 嘎嘎好
+[173ms] ok
+https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt
+
+[182ms] TvBox 单仓
+https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json
+
+[184ms] 王二小放牛娃
+https://www.xn--4kq62z5rby2qupq9ub.top/
+
+[215ms] 饭太硬
+https://qist.wyfc.qzz.io/fty.json
+
+[299ms] 11
+https://ghfast.top/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt
+
+[305ms] 01
+https://pz.v88.qzz.io?format=2&source=full
+
+[309ms] liu123
+http://xhztv.top/dc
+
+[325ms] 我的
+https://teach.link/7BgCf8
+
+[338ms] 5
+https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json
+
+[347ms] 我的
+https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json
+
+[355ms] 猎人IPTV
+https://github.com/xisohi/CHINA-IPTV
+
+[374ms] 饭太硬
+http://fty.888484.xyz/tv
+
+[384ms] 拾光多仓
+http://xmbjm.fh4u.org/dc.txt
+
+[387ms] 高级的很
+https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json
+
+[411ms] 嘎嘎好
 https://pastebin.com/raw/gtbKvnE1
 
-[828ms] 装歌
-https://tv.nxog.top/m/111.php
+[413ms] 00000
+https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json
 
-[860ms] https://www.ls660.com/TV/feimao.json
-https://www.ls660.com/TV/feimao.json
+[432ms] https://9280.kstore.space/wex.json
+https://9280.kstore.space/wex.json
 
-[1028ms] tvbox放飞
-https://jinenge.us.kg/app/tvbox/tvbox.json
+[436ms] 饭太硬
+http://fty.333232.xyz/tv
 
-[1088ms] |号线路
-https://cnb.cool/srka/aow/-/git/raw/main/config
-
-[1126ms] zwz
-https://api.starlink.fan/api/FwaII1.json
-
-[1153ms] 影视仓2
-http://Link3.cc/uuccc
-
-[1244ms] https://700sjro44343.vicp.fun/eggp/0615/tv.php
-https://700sjro44343.vicp.fun/eggp/0615/tv.php
-
-[1351ms] 摸鱼主用二
-https://xn--ihqu10cn4c.xn--v4q818bf34b.cc
-
-[1356ms] 直播电视IPV4
+[453ms] 直播电视IPV4
 https://live.zbds.top/tv/iptv4.txt
 
-[1365ms] xn--6orr3pi6g9uu
-http://xn--6orr3pi6g9uu.top/
+[455ms] 11
+http://a.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8Capp&mz=index&jar=index&123&b=tv
 
-[1461ms] 【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】
+[491ms] my interface
+http://124.223.214.31:8/api.json
+
+[507ms] 123
+http://47.96.82.41:5188/rose/18/xgg.json
+
+[526ms] 月光宝盒
+https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
+
+[528ms] 謳歌
+http://tv.nxog.top/
+
+[543ms] 【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】
 http://124.223.214.31:16/8888
 
-[1471ms] 宝盒接口
-http://宝盒接口.top
+[571ms] 1
+http://xtvantsc.xyz/4gtv.json
 
-[1537ms] hhh
-https://www.iyouhun.com/tv/fty
+[589ms] 大嗷呜
+https://9763.kstore.vip/aowu.json
 
-[1625ms] 金鹰
-http://550.3vcn.work/wdjyys.json
+[602ms] 欧拉
+http://tv.nxog.top
 
-[1648ms] 游魂多仓
+[603ms] 牛儿
+https://9280.kstore.space/wex.json
+
+[641ms] 1
+https://9280.kstore.vip/aiwex.json
+
+[729ms] 1
+http://8.138.7.223/tv.txt
+
+[762ms] tv
+https://www.252035.xyz/z/FongMi.json
+
+[763ms] 软件
+http://47.96.82.41:5188/api.json
+
+[782ms] PG
+https://www.252035.xyz/p/jsm.json
+
+[795ms] 王二小放牛娃
+http://tv.999888987.xyz
+
+[819ms] 哦
+https://a.nxog.top?mm=328&ou=%E8%A3%85%F0%9F%85%B1
+
+[833ms] 王二小
+https://9280.kstore.vip/newwex.json
+
+[854ms] 摸鱼儿
+https://6800.kstore.vip/fish.json
+
+[856ms] 牛二
+https://9280.kstore.space/newwex.json
+
+[892ms] 少儿频道
+https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer
+
+[907ms] 装歌
+https://tv.nxog.top/m/111.php
+
+[955ms] http://www.xn--sss604efuw.net/tv
+http://www.xn--sss604efuw.net/tv
+
+[963ms] zwz
+https://api.starlink.fan/api/FwaII1.json
+
+[1072ms] |号线路
+https://cnb.cool/srka/aow/-/git/raw/main/config
+
+[1195ms] tvbox放飞
+https://jinenge.us.kg/app/tvbox/tvbox.json
+
+[1195ms] 影视仓2
+http://Link3.cc/uuccc
+
+[1331ms] 王二小接口
+http://tvbox.xn--4kq62z5rby2qupq9ub.top/
+
+[1396ms] 游魂多仓
 https://www.iyouhun.com/tv/dc
 
-[2043ms] 新接口
+[1450ms] hhh
+https://www.iyouhun.com/tv/fty
+
+[1491ms] 摸鱼主用二
+https://xn--ihqu10cn4c.xn--v4q818bf34b.cc
+
+[1544ms] 新接口
 https://www.iyouhun.com/tv/wex
 
-[2221ms] 二月红接口
-https://700sjro44343.vicp.fun/eggp/0211/tv.json
+[1616ms] xn--6orr3pi6g9uu
+http://xn--6orr3pi6g9uu.top/
 
-[3383ms] 接口
-https://android.lushunming.qzz.io/json/index.json
+[1672ms] https://www.ls660.com/TV/feimao.json
+https://www.ls660.com/TV/feimao.json
 
-[3658ms] 1
-https://700sjro44343.vicp.fun/240731/one/duo.txt
-
-[3964ms] 御制(无采集)-加速
-https://yqx.imgos.cn/yqx/tv/yqx2.json
-
-[4909ms] 1
-https://gitee.com/pp-pangpang/2026/raw/master/mylive.webp
-
-[5083ms] 我的TV接口
+[1700ms] 我的TV接口
 http://z.qiqiv.cn/123.txt
 
-[5672ms] 2
-https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json
+[1772ms] 宝盒接口
+http://宝盒接口.top
 
-[7121ms] 1
+[1793ms] 1
+https://700sjro44343.vicp.fun/240731/one/duo.txt
+
+[1803ms] 御制(无采集)-加速
+https://yqx.imgos.cn/yqx/tv/yqx2.json
+
+[1848ms] 接口
+https://android.lushunming.qzz.io/json/index.json
+
+[1905ms] https://700sjro44343.vicp.fun/eggp/0615/tv.php
+https://700sjro44343.vicp.fun/eggp/0615/tv.php
+
+[2114ms] 二月红接口
+https://700sjro44343.vicp.fun/eggp/0211/tv.json
+
+[2205ms] 金鹰
+http://550.3vcn.work/wdjyys.json
+
+[2681ms] 接口
+https://700sjro44343.vicp.fun/vip/vip/duo.txt
+
+[9648ms] 1
 https://gitee.com/zhel-yong/doudou-movies--tv/blob/master/%E8%B1%86%E8%B1%86%E5%BD%B1%E8%A7%86.json
+
+[10102ms] 2
+https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json
 
