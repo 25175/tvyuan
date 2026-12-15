@@ -2,8 +2,17 @@
   "spider": "",
   "sites": [
     {
+      "key": "影视 • 360",
+      "name": "[499KB/s|22170ms|中] 影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "🦚360┃采集",
-      "name": "[395KB/s|3875ms|中] 🦚360┃采集",
+      "name": "[497KB/s|5160ms|中] 🦚360┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
@@ -12,7 +21,7 @@
     },
     {
       "key": "360资源",
-      "name": "[380KB/s|4210ms|中] 360资源",
+      "name": "[269KB/s|1378ms|中] 360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -20,26 +29,26 @@
       "filterable": 0
     },
     {
-      "key": "影视 • 360",
-      "name": "[372KB/s|4284ms|中] 影视 • 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "key": "黄AV资源(已修复)",
+      "name": "[6938KB/s|150ms|稳] 黄AV资源(已修复)",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🎀红牛┃采集",
-      "name": "[4040KB/s|2997ms|稳] 🎀红牛┃采集",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "key": "香奶儿资源(已修复)",
+      "name": "[5498KB/s|205ms|稳] 香奶儿资源(已修复)",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "火速 | 采集",
-      "name": "[3749KB/s|752ms|稳] 火速 | 采集",
+      "name": "[2689KB/s|986ms|稳] 火速 | 采集",
       "type": 1,
       "api": "https://api.huosuapi.cc/api.php/provide/vod/",
       "searchable": 1,
@@ -47,8 +56,17 @@
       "filterable": 0
     },
     {
+      "key": "👖裤佬丨采集",
+      "name": "[2664KB/s|939ms|稳] 👖裤佬丨采集",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "嘿嘿 | 采集",
-      "name": "[3686KB/s|554ms|稳] 嘿嘿 | 采集",
+      "name": "[2590KB/s|494ms|稳] 嘿嘿 | 采集",
       "type": 1,
       "api": "https://api.heiapi.cc/api.php/provide/vod/",
       "searchable": 1,
@@ -57,7 +75,7 @@
     },
     {
       "key": "大奶子 | 采集",
-      "name": "[3331KB/s|388ms|稳] 大奶子 | 采集",
+      "name": "[1992KB/s|570ms|稳] 大奶子 | 采集",
       "type": 1,
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "searchable": 1,
@@ -65,28 +83,10 @@
       "filterable": 0
     },
     {
-      "key": "鸡坤 | 采集",
-      "name": "[2842KB/s|539ms|稳] 鸡坤 | 采集",
+      "key": "采集视频3",
+      "name": "[1914KB/s|1162ms|稳] 采集视频3",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "奶香 | 采集",
-      "name": "[2658KB/s|807ms|稳] 奶香 | 采集",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "爱奇艺资源",
-      "name": "[2187KB/s|1433ms|稳] 爱奇艺资源",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
