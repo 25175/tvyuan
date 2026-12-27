@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "360资源",
-      "name": "[168KB/s|4138ms|中] 360资源",
+      "name": "[116KB/s|1835ms|中] 360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -12,7 +12,7 @@
     },
     {
       "key": "影视 • 360",
-      "name": "[165KB/s|2500ms|中] 影视 • 360",
+      "name": "[106KB/s|1990ms|中] 影视 • 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -21,7 +21,7 @@
     },
     {
       "key": "🦚360┃采集",
-      "name": "[157KB/s|3422ms|中] 🦚360┃采集",
+      "name": "[54KB/s|2323ms|慢] 🦚360┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
@@ -30,7 +30,7 @@
     },
     {
       "key": "*91麻豆",
-      "name": "[5686KB/s|264ms|稳] *91麻豆",
+      "name": "[9396KB/s|183ms|稳] *91麻豆",
       "type": 1,
       "api": "https://91md.me/api.php/provide/vod/",
       "searchable": 1,
@@ -38,35 +38,17 @@
       "filterable": 0
     },
     {
-      "key": "厂长┃二号",
-      "name": "[4169KB/s|2478ms|稳] 厂长┃二号",
+      "key": "采集视频3",
+      "name": "[5832KB/s|827ms|稳] 采集视频3",
       "type": 1,
-      "api": "https://api.changzhang.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "第一┃资源",
-      "name": "[3597KB/s|441ms|稳] 第一┃资源",
-      "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "奶香 | 采集",
-      "name": "[2857KB/s|692ms|稳] 奶香 | 采集",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "💥丨爱看2k丨微广",
-      "name": "[2797KB/s|561ms|稳] 💥丨爱看2k丨微广",
+      "name": "[5776KB/s|237ms|稳] 💥丨爱看2k丨微广",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
@@ -74,8 +56,26 @@
       "filterable": 0
     },
     {
+      "key": "iKun资源",
+      "name": "[5752KB/s|642ms|稳] iKun资源",
+      "type": 0,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "旺旺┃二号",
+      "name": "[5395KB/s|403ms|稳] 旺旺┃二号",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "鸡坤 | 采集",
-      "name": "[2691KB/s|667ms|稳] 鸡坤 | 采集",
+      "name": "[4824KB/s|518ms|稳] 鸡坤 | 采集",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -83,10 +83,10 @@
       "filterable": 0
     },
     {
-      "key": "金鹰资源",
-      "name": "[2537KB/s|2109ms|稳] 金鹰资源",
+      "key": "🌼如意┃影视🌼",
+      "name": "[3940KB/s|1163ms|稳] 🌼如意┃影视🌼",
       "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
