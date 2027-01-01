@@ -46,7 +46,7 @@ Keeps multiple repositories independent. Each source has its own JAR and sites, 
 
 | Client | Multi-Repo | Repository Address |
 |--------|:----:|---------|
-| TVBox Original | ❌ | [GitHub Releases](https://github.com/o0HalfLife0o/TVBoxOSC/releases) |
+| TVBox Original | ❌ | [GitHub Releases](https://github.com/j4Uq/TVBoxOSC/releases) |
 | Yingshicang (影视仓) | ✅ | [GitHub Repo](https://github.com/q215613905/TVBoxOSC) |
 | FongMi (丰米) | ✅ | [GitHub Repo](https://github.com/FongMi/Release) |
 | TVBox Bundle Download | - | [Cloud Drive Download](https://pan.wpcoder.cn/?dir=tvbox) |

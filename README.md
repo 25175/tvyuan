@@ -46,7 +46,7 @@ https://tv.cc0cd.cc.cd
 
 | 客户端 | 多仓 | 仓库地址 |
 |--------|:----:|---------|
-| TVBox 原版 | ❌ | [GitHub Releases](https://github.com/o0HalfLife0o/TVBoxOSC/releases) |
+| TVBox 原版 | ❌ | [GitHub Releases](https://github.com/j4Uq/TVBoxOSC/releases) |
 | 影视仓 | ✅ | [GitHub 仓库](https://github.com/q215613905/TVBoxOSC) |
 | FongMi（丰米）| ✅ | [GitHub 仓库](https://github.com/FongMi/Release) |
 | TVBox 合集下载 | - | [网盘下载](https://pan.wpcoder.cn/?dir=tvbox) |
